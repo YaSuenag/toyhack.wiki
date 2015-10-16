@@ -73,8 +73,8 @@ Raspberry PiはデフォルトでI2Cが使えません。```raspi-config```のAd
 | close                                                      | ガブリボルバー開口部クローズ |
 | rotate                                                     | ガブリボルバー回転           |
 | trigger                                                    | トリガー                     |
-| minityra [on|off]                                          | ミニティラ接続ON/OFF         |
-| calibur [on|off]                                           | ガブリカリバー接続ON/OFF     |
+| minityra [on/off]                                          | ミニティラ接続ON/OFF         |
+| calibur [on/off]                                           | ガブリカリバー接続ON/OFF     |
 | exit                                                       | 終了                         |
 
 ## 獣電池リスト
