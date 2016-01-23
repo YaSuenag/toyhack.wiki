@@ -16,3 +16,4 @@
 ## おもちゃ別配線・プログラム情報
 * 獣電戦隊キョウリュウジャー
  * [ガブリボルバー](https://github.com/YaSuenag/toyhack/wiki/gaburevolver)
+ * [ガブティラ・デ・カーニバル](https://github.com/YaSuenag/toyhack/wiki/minityra)
