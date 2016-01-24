@@ -63,7 +63,7 @@ Raspberry PiはデフォルトでI2Cが使えません。 ```raspi-config``` の
 | list                                                       | 獣電池IDリストの表示         |
 | judenchi <獣電池ID>                                        | 獣電池セット                 |
 | gabu                                                       | かみつきアクション           |
-| mode <overcharge/carnival>                                 | モード設定                   |
+| mode [overcharge/carnival]                                 | モード設定                   |
 | gaburevolver [on/off]                                      | ガブリボルバー接続ON/OFF     |
 | trigger                                                    | トリガー                     |
 | side                                                       | 本体横ボタンスイッチ         |
