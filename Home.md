@@ -24,4 +24,4 @@
     * [ガブリボルバー](https://github.com/YaSuenag/toyhack/wiki/gaburevolver)
     * [ガブティラ・デ・カーニバル](https://github.com/YaSuenag/toyhack/wiki/minityra)
 * 妖怪ウォッチ
-    * [DX妖怪ウォッチ](https://github.com/YaSuenag/toyhack/wiki/yokai-watch-dx)
+    * [DX妖怪ウォッチ / 零式](https://github.com/YaSuenag/toyhack/wiki/yokai-watch-dx)
